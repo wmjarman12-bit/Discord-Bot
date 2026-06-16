@@ -1,0 +1,89 @@
+(node:16224) Warning: Supplying "ephemeral" for interaction response options is deprecated. Utilize flags instead.
+(Use `node --trace-warnings ...` to show where the warning was created)
+cancel: update failed DiscordAPIError[10062]: Unknown interaction
+    at handleErrors (C:\Users\wmjar\Downloads\discord-bot\node_modules\@discordjs\rest\dist\index.js:762:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async BurstHandler.runRequest (C:\Users\wmjar\Downloads\discord-bot\node_modules\@discordjs\rest\dist\index.js:866:23)
+    at async _REST.request (C:\Users\wmjar\Downloads\discord-bot\node_modules\@discordjs\rest\dist\index.js:1307:22)
+    at async ButtonInteraction.update (C:\Users\wmjar\Downloads\discord-bot\node_modules\discord.js\src\structures\interfaces\InteractionResponses.js:354:22)
+    at async Client.<anonymous> (C:\Users\wmjar\Downloads\discord-bot\src\index.js:183:15) {
+  requestBody: { files: [], json: { type: 7, data: [Object] } },
+  rawError: { message: 'Unknown interaction', code: 10062 },
+  code: 10062,
+  status: 404,
+  method: 'POST',
+  url: 'https://discord.com/api/v10/interactions/1516506113363935362/aW50ZXJhY3Rpb246MTUxNjUwNjExMzM2MzkzNTM2MjpOZGJIMTVEUUVoek5xaTVDWW1naUlMM2MyT2JlUjhxUTZUcHhJdmJ3NFkxV0ZINUZINmdkZ2wzNXp3OGdpdUQ0UEpzMTZRZ2RZa1pUUGpMYkt3anlRVTdpdVVmdUFLNWdqZ3BrSnJmSkVyRFdGZVZqSFdwaFoyTmpLb0ZyRjF1bQ/callback?with_response=false'
+}
+(node:17304) Warning: Supplying "ephemeral" for interaction response options is deprecated. Utilize flags instead.
+(Use `node --trace-warnings ...` to show where the warning was created)
+timeoff: failed to send immediate ephemeral reply DiscordAPIError[10062]: Unknown interaction
+    at handleErrors (C:\Users\wmjar\Downloads\discord-bot\node_modules\@discordjs\rest\dist\index.js:762:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async BurstHandler.runRequest (C:\Users\wmjar\Downloads\discord-bot\node_modules\@discordjs\rest\dist\index.js:866:23)
+    at async _REST.request (C:\Users\wmjar\Downloads\discord-bot\node_modules\@discordjs\rest\dist\index.js:1307:22)
+    at async ChatInputCommandInteraction.reply (C:\Users\wmjar\Downloads\discord-bot\node_modules\discord.js\src\structures\interfaces\InteractionResponses.js:193:22)
+    at async Object.execute (C:\Users\wmjar\Downloads\discord-bot\src\commands\timeoff.js:49:7)
+    at async Client.<anonymous> (C:\Users\wmjar\Downloads\discord-bot\src\index.js:101:11) {
+  requestBody: { files: [], json: { type: 4, data: [Object] } },
+  rawError: { message: 'Unknown interaction', code: 10062 },
+  code: 10062,
+  status: 404,
+  method: 'POST',
+  url: 'https://discord.com/api/v10/interactions/1516513314816135461/aW50ZXJhY3Rpb246MTUxNjUxMzMxNDgxNjEzNTQ2MTo4N2ZpeEtwM2NnTDZDQ1VETEs3aFdrYmZrWXQ1QVlKNlBoTWttM1lkR25DeWladmNoQzlIUXhDb0ZaU0lFS3g2SEc5bEt5WDNuZlVWWDRKUE10bEZQaTZFeHhlMjdnaVhjSng1ZDRkODJNWHVxVzM4THgwRVJRc1lQcTd6cVd5UQ/callback?with_response=false'
+}
+node:events:487
+      throw er; // Unhandled 'error' event
+      ^
+
+DiscordAPIError[10062]: Unknown interaction
+    at handleErrors (C:\Users\wmjar\Downloads\discord-bot\node_modules\@discordjs\rest\dist\index.js:762:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async BurstHandler.runRequest (C:\Users\wmjar\Downloads\discord-bot\node_modules\@discordjs\rest\dist\index.js:866:23)
+    at async _REST.request (C:\Users\wmjar\Downloads\discord-bot\node_modules\@discordjs\rest\dist\index.js:1307:22)
+    at async ButtonInteraction.reply (C:\Users\wmjar\Downloads\discord-bot\node_modules\discord.js\src\structures\interfaces\InteractionResponses.js:193:22)
+Emitted 'error' event on Client instance at:
+    at emitUnhandledRejectionOrErr (node:events:392:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:92:21) {
+  requestBody: {
+    files: [],
+    json: {
+      type: 4,
+      data: {
+        content: 'No pending timeoff request found.',
+        tts: false,
+        nonce: undefined,
+        enforce_nonce: false,
+        embeds: undefined,
+        components: undefined,
+        username: undefined,
+        avatar_url: undefined,
+        allowed_mentions: undefined,
+        flags: 64,
+        message_reference: undefined,
+        attachments: undefined,
+        sticker_ids: undefined,
+        thread_name: undefined,
+        applied_tags: undefined,
+        poll: undefined
+      }
+    }
+  },
+  rawError: { message: 'Unknown interaction', code: 10062 },
+  code: 10062,
+  status: 404,
+  method: 'POST',
+  url: 'https://discord.com/api/v10/interactions/1516513354070491136/aW50ZXJhY3Rpb246MTUxNjUxMzM1NDA3MDQ5MTEzNjpxWjJjMkl3c1VtMEU5ZnNnSkRkNEpkSDZ5ck1JNGVJZ1VRbGh5STlQUnhMY2h2aWVPRUNCWnhBU3l2SGlmNnptQjk1YVJLWm1HRkE2WDQ1eWpaSFlYMDZBb2xSODhPVXlZRnRUcG14NDZxcnI2RUNqRkxCOGVtV0FIWGxQbkdaTg/callback?with_response=false'
+}
+
+Node.js v24.16.0
+(node:14288) Warning: Supplying "ephemeral" for interaction response options is deprecated. Utilize flags instead.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:13268) Warning: Supplying "ephemeral" for interaction response options is deprecated. Utilize flags instead.
+(Use `node --trace-warnings ...` to show where the warning was created)
+approve: active timeoff channel not found your-active-timeoff-channel-id
+(node:16676) Warning: Supplying "ephemeral" for interaction response options is deprecated. Utilize flags instead.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:10124) Warning: Supplying "ephemeral" for interaction response options is deprecated. Utilize flags instead.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:17176) Warning: Supplying "ephemeral" for interaction response options is deprecated. Utilize flags instead.
+(Use `node --trace-warnings ...` to show where the warning was created)

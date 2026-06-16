@@ -1,0 +1,119 @@
+(node:10596) Warning: Supplying "ephemeral" for interaction response options is deprecated. Utilize flags instead.
+(Use `node --trace-warnings ...` to show where the warning was created)
+timeoff: failed to send immediate ephemeral reply DiscordAPIError[10062]: Unknown interaction
+    at handleErrors (C:\Users\wmjar\Downloads\discord-bot\node_modules\@discordjs\rest\dist\index.js:762:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async BurstHandler.runRequest (C:\Users\wmjar\Downloads\discord-bot\node_modules\@discordjs\rest\dist\index.js:866:23)
+    at async _REST.request (C:\Users\wmjar\Downloads\discord-bot\node_modules\@discordjs\rest\dist\index.js:1307:22)
+    at async ChatInputCommandInteraction.reply (C:\Users\wmjar\Downloads\discord-bot\node_modules\discord.js\src\structures\interfaces\InteractionResponses.js:193:22)
+    at async Object.execute (C:\Users\wmjar\Downloads\discord-bot\src\commands\timeoff.js:49:7)
+    at async Client.<anonymous> (C:\Users\wmjar\Downloads\discord-bot\src\index.js:101:11) {
+  requestBody: { files: [], json: { type: 4, data: [Object] } },
+  rawError: { message: 'Unknown interaction', code: 10062 },
+  code: 10062,
+  status: 404,
+  method: 'POST',
+  url: 'https://discord.com/api/v10/interactions/1516505786950352976/aW50ZXJhY3Rpb246MTUxNjUwNTc4Njk1MDM1Mjk3NjoyVU5DT3RPRzZvUjY4VVk4SHlnUUlKVHhYc2N5MnhJS3plMkZ2S1hkMFhsV1p0TUZ3ODBJTFdmb0Rsd2hUcEo1eWJROXoyZmxuR2F0ZGNacThzbmlKV0t3RE0zWWhZWllpVDdyWWl3Rlg0bEpoaHlNd1VaSkhOQ3c4aVRYQ1hnNA/callback?with_response=false'
+}
+confirm: update failed DiscordAPIError[10062]: Unknown interaction
+    at handleErrors (C:\Users\wmjar\Downloads\discord-bot\node_modules\@discordjs\rest\dist\index.js:762:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async BurstHandler.runRequest (C:\Users\wmjar\Downloads\discord-bot\node_modules\@discordjs\rest\dist\index.js:866:23)
+    at async _REST.request (C:\Users\wmjar\Downloads\discord-bot\node_modules\@discordjs\rest\dist\index.js:1307:22)
+    at async ButtonInteraction.update (C:\Users\wmjar\Downloads\discord-bot\node_modules\discord.js\src\structures\interfaces\InteractionResponses.js:354:22)
+    at async Client.<anonymous> (C:\Users\wmjar\Downloads\discord-bot\src\index.js:140:15) {
+  requestBody: { files: [], json: { type: 7, data: [Object] } },
+  rawError: { message: 'Unknown interaction', code: 10062 },
+  code: 10062,
+  status: 404,
+  method: 'POST',
+  url: 'https://discord.com/api/v10/interactions/1516505808983298313/aW50ZXJhY3Rpb246MTUxNjUwNTgwODk4MzI5ODMxMzpsN0RtOEVWelJ4MTR4RmRXWFZnbzdiRktlbklXODdzRkF5UGcwQ1RhU2wzTmZtWmtKV3VpUDNGS3djUHJ4MDY2Qk1ETTdoZW85ZFdqRnVDUlRJVWVvR1ljR3dLN0YxUGlQMThQbDNJMVBnczR2a2M1SWxOUHJYMVhaNnBzd0o3OQ/callback?with_response=false'
+}
+timeoff: failed to send immediate ephemeral reply DiscordAPIError[10062]: Unknown interaction
+    at handleErrors (C:\Users\wmjar\Downloads\discord-bot\node_modules\@discordjs\rest\dist\index.js:762:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async BurstHandler.runRequest (C:\Users\wmjar\Downloads\discord-bot\node_modules\@discordjs\rest\dist\index.js:866:23)
+    at async _REST.request (C:\Users\wmjar\Downloads\discord-bot\node_modules\@discordjs\rest\dist\index.js:1307:22)
+    at async ChatInputCommandInteraction.reply (C:\Users\wmjar\Downloads\discord-bot\node_modules\discord.js\src\structures\interfaces\InteractionResponses.js:193:22)
+    at async Object.execute (C:\Users\wmjar\Downloads\discord-bot\src\commands\timeoff.js:49:7)
+    at async Client.<anonymous> (C:\Users\wmjar\Downloads\discord-bot\src\index.js:101:11) {
+  requestBody: { files: [], json: { type: 4, data: [Object] } },
+  rawError: { message: 'Unknown interaction', code: 10062 },
+  code: 10062,
+  status: 404,
+  method: 'POST',
+  url: 'https://discord.com/api/v10/interactions/1516505934598377633/aW50ZXJhY3Rpb246MTUxNjUwNTkzNDU5ODM3NzYzMzpHa0lmcmhQVUxaZ3ZpM0prSXFhVjZYeGZyYzN6MllkeDZFRGhKTzJQZ1N3YlNrWjh1eUJFRWRuOHZYVEVWWEt0WTB2Ym5taUVSSW92bnN1d0w3RnZyV0R3Q0tpSnV4Mm9WRW5yUnJMNjJrd25jY2pXU3lPc2VlNE0wRTdrOUtQVA/callback?with_response=false'
+}
+cancel: update failed DiscordAPIError[10062]: Unknown interaction
+    at handleErrors (C:\Users\wmjar\Downloads\discord-bot\node_modules\@discordjs\rest\dist\index.js:762:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async BurstHandler.runRequest (C:\Users\wmjar\Downloads\discord-bot\node_modules\@discordjs\rest\dist\index.js:866:23)
+    at async _REST.request (C:\Users\wmjar\Downloads\discord-bot\node_modules\@discordjs\rest\dist\index.js:1307:22)
+    at async ButtonInteraction.update (C:\Users\wmjar\Downloads\discord-bot\node_modules\discord.js\src\structures\interfaces\InteractionResponses.js:354:22)
+    at async Client.<anonymous> (C:\Users\wmjar\Downloads\discord-bot\src\index.js:183:15) {
+  requestBody: { files: [], json: { type: 7, data: [Object] } },
+  rawError: { message: 'Unknown interaction', code: 10062 },
+  code: 10062,
+  status: 404,
+  method: 'POST',
+  url: 'https://discord.com/api/v10/interactions/1516506114315784305/aW50ZXJhY3Rpb246MTUxNjUwNjExNDMxNTc4NDMwNTpWNDZHWTdhZjluZVhvTllOZEQ2aXBYdXJjRllCT0tqeWpIckwxelFob2NDMmYxV3lOcVJ0NUd5U3dUOGZGY0luMTVkV29rMWhqUXdPZHhUSWxoREJOMk5KMVhRZlZBTkNJTEo2em1KYVp5SE1GVEVMOTJMUzB5dXFZTmU4clBvZg/callback?with_response=false'
+}
+cancel: update failed DiscordAPIError[10062]: Unknown interaction
+    at handleErrors (C:\Users\wmjar\Downloads\discord-bot\node_modules\@discordjs\rest\dist\index.js:762:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async BurstHandler.runRequest (C:\Users\wmjar\Downloads\discord-bot\node_modules\@discordjs\rest\dist\index.js:866:23)
+    at async _REST.request (C:\Users\wmjar\Downloads\discord-bot\node_modules\@discordjs\rest\dist\index.js:1307:22)
+    at async ButtonInteraction.update (C:\Users\wmjar\Downloads\discord-bot\node_modules\discord.js\src\structures\interfaces\InteractionResponses.js:354:22)
+    at async Client.<anonymous> (C:\Users\wmjar\Downloads\discord-bot\src\index.js:183:15) {
+  requestBody: { files: [], json: { type: 7, data: [Object] } },
+  rawError: { message: 'Unknown interaction', code: 10062 },
+  code: 10062,
+  status: 404,
+  method: 'POST',
+  url: 'https://discord.com/api/v10/interactions/1516513339776303196/aW50ZXJhY3Rpb246MTUxNjUxMzMzOTc3NjMwMzE5Njo4MFpZZWxhQVQ0SkV0cGlFUXQ4aGJORzRoQUN2VEtoZGRwWVp0UENkbUZuUjdLSlg5dmd2NHJMZEpOZ0NJc2Nzb29MRFBDV0Z4UGhYMEVYZGljdjFtRVo1WjlwVGZoaHZPdnQzTEIzTVFJR2J4dWQwejF3Rm4yVlMzNG9nUDhKSg/callback?with_response=false'
+}
+node:events:487
+      throw er; // Unhandled 'error' event
+      ^
+
+DiscordAPIError[10062]: Unknown interaction
+    at handleErrors (C:\Users\wmjar\Downloads\discord-bot\node_modules\@discordjs\rest\dist\index.js:762:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async BurstHandler.runRequest (C:\Users\wmjar\Downloads\discord-bot\node_modules\@discordjs\rest\dist\index.js:866:23)
+    at async _REST.request (C:\Users\wmjar\Downloads\discord-bot\node_modules\@discordjs\rest\dist\index.js:1307:22)
+    at async ButtonInteraction.reply (C:\Users\wmjar\Downloads\discord-bot\node_modules\discord.js\src\structures\interfaces\InteractionResponses.js:193:22)
+Emitted 'error' event on Client instance at:
+    at emitUnhandledRejectionOrErr (node:events:392:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:92:21) {
+  requestBody: {
+    files: [],
+    json: {
+      type: 4,
+      data: {
+        content: 'No pending timeoff request found.',
+        tts: false,
+        nonce: undefined,
+        enforce_nonce: false,
+        embeds: undefined,
+        components: undefined,
+        username: undefined,
+        avatar_url: undefined,
+        allowed_mentions: undefined,
+        flags: 64,
+        message_reference: undefined,
+        attachments: undefined,
+        sticker_ids: undefined,
+        thread_name: undefined,
+        applied_tags: undefined,
+        poll: undefined
+      }
+    }
+  },
+  rawError: { message: 'Unknown interaction', code: 10062 },
+  code: 10062,
+  status: 404,
+  method: 'POST',
+  url: 'https://discord.com/api/v10/interactions/1516513372714172627/aW50ZXJhY3Rpb246MTUxNjUxMzM3MjcxNDE3MjYyNzpSZVVXVFNxZVk5NEpUTmc2cDV6dTU1ekU5cVpmZHpQNEx2Z3VVdkZudkVOQko1TkQ2clYwOWxuZVdhU3I3Tm5Yb29MYVF4MGV3Yjg3NHFveWJCYTJUUjVqc3hNMlBXZnFnQUREYlhuZU91NTVoNzZHQlpqMEZOQUNYUDFUWVpyYg/callback?with_response=false'
+}
+
+Node.js v24.16.0
